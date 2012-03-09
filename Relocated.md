@@ -1,1 +1,0 @@
-EasyMSP has been relocated to [Google Code](www.code.google.com/p/easymsp)
